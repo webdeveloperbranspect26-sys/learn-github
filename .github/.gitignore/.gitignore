@@ -1,0 +1,12 @@
+# ملفات النظام
+.DS_Store
+Thumbs.db
+
+# إعدادات المحرر
+.vscode/
+
+# ملفات سرية
+.env
+
+# مكتبات
+node_modules/
